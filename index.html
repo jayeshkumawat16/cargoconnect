@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CargoConnect — Multi-Partner Logistics Collaboration</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div id="app" class="app-shell">
+    <aside id="sidebar" class="sidebar" aria-label="Partner role switcher and navigation"></aside>
+
+    <div class="workspace">
+      <header id="topbar" class="topbar"></header>
+      <main id="workspace-content" class="workspace-content">
+        <div class="empty-state">Initializing CargoConnect IndexedDB workspace...</div>
+      </main>
+    </div>
+  </div>
+
+  <div id="drawer-root" class="drawer-root"></div>
+  <div id="modal-root"></div>
+  <div id="walkthrough-root"></div>
+  <div id="toast-root" class="toast-root" aria-live="polite"></div>
+
+  <input type="file" id="restore-json-input" accept="application/json,.json" hidden />
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
